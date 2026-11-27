@@ -1,0 +1,6 @@
+{
+  "appId": "com.apotek.keuangan",
+  "appName": "Manajemen Keuangan Apotek",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
